@@ -54,4 +54,53 @@ Properties:
 * `w`: (Number) Width of the rectangle
 * `h`: (Number) Height of the rectangle
 * `color`: (String) Color of the rectangle
-* `script`: (List) The list of scripts it has (Each script gets run on update)
+* `scripts`: (List) The list of scripts it has (Each script gets run on update)
+
+***
+### `Circle(x,y,r,color)`
+Initializes a `Circle` object.  
+Parameters:
+* `x`: (Number) Center X position 
+* `y`: (Number) Center Y position
+* `r`: (Number) Radius of the circle
+* `color`: (String) Color of the circle
+
+Properties:
+* `x`: (Number) Center X position 
+* `y`: (Number) Center Y position
+* `r`: (Number) Radius of the circle
+* `color`: (String) Color of the circle
+* `scripts`: (List) The list of scripts it has (Each script gets run on update)
+
+***
+
+### `Image(x,y,w,h,src)`
+Initializes a `Image` object.  
+Parameters:
+* `x`: (Number) Center X position 
+* `y`: (Number) Center Y position
+* `w`: (Number) Width of the image
+* `h`: (Number) Height of the image
+* `src`: (String) Link to the image
+
+Properties:
+* `x`: (Number) Center X position 
+* `y`: (Number) Center Y position
+* `w`: (Number) Width of the image
+* `h`: (Number) Height of the image
+* `src`: (String) Link to the image
+* `elm`: (HTML Element) Element of the image (not added to the document)
+* `scripts`: (List) The list of scripts it has (Each script gets run on update)
+
+***
+
+### `Sprite(update,draw)` **(Incomplete)**
+A base plate for making custom sprites.  
+Parameters:
+* `update`: (Function) Update function (Gets called every frame update)
+* `draw`: (Function) Draw function (Gets called _after_ every frame update)
+
+Properties:
+* `update`: (Function) Update function (Gets called every frame update)
+* `draw`: (Function) Draw function (Gets called _after_ every frame update)
+* `scripts`: (List) The list of scripts it has
