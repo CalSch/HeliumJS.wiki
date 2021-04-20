@@ -1,2 +1,2 @@
 # Welcome to the HeliumJS wiki!
-[Docs](/docs)
+HeliumJS is a JavaScript game engine for the web!
