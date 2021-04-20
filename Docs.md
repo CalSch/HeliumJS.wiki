@@ -8,7 +8,7 @@ Parameters:
 * `canvas`: A [`Canvas`](#canvaswidthheightid) object for the game to draw on
 * `frameRate`: The rate of the game loop (Optional, default is `60`)
 ### `Canvas(width,height,id)`
-Initialized a `Canvas` object.
+Initialized a `Canvas` object.  
 Parameters:
 * `width`: Width of the canvas
 * `height`: Height of the canvas
