@@ -1,15 +1,19 @@
+## Table of contents
+1. [Intro](#intro)
+2. [HTML](#html)
+3. [Making the game](#making-the-game)
+4. [Adding input with Scripts](#adding-input-with-scripts)
+  
+  
+## Intro
 Here is how to make your first HeliumJS game.  
-(The finished product can be found [here](https://github.com/CalSch/HeliumJS/blob/master/examples/first-game.html))  
 In this tutorial you will learn:  
 * How to make a basic game with HeliumJS
 * How to make sprites
 * How to add scripts to sprites
 * How to get input
 
-## Table of contents
-1. [HTML](#html)
-2. [Making the game](#making-the-game)
-3. [Adding input with Scripts](#adding-input-with-scripts) 
+(The finished product can be found [here](https://github.com/CalSch/HeliumJS/blob/master/examples/first-game.html))  
 ## HTML
 Let's start with the HTML, here's the base code:
 ```html
@@ -84,9 +88,9 @@ game.start();
 ```
 ## Adding input with Scripts
 Congratulations! You just made your first game with HeliumJS!  
-If you open the html file in the browser, it should look something like this:  
+If you open the html file in the browser, it should look something like this: (Your canvas border might look a bit different, but that doesn't matter)  
 ![](https://raw.githubusercontent.com/CalSch/HeliumJS/master/images/FirstGame-1.png)  
-But it doesnt do anything, so let's make the player move!  
+It works, but it doesn't do anything, so let's make the player move!  
   
 First, let's make a new script called `movementScript` and add it to the player:
 ```js
@@ -137,4 +141,5 @@ game.setCamera(camera);
 game.start();
 ```
   
-Now it's done! Open the html file in your browser and the player should respond to input.
+Now it's done! Open the html file in your browser and the player should respond to input.  
+Good job :)
