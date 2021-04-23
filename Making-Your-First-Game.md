@@ -1,5 +1,16 @@
 Here is how to make your first HeliumJS game.  
 (The finished product can be found [here](https://github.com/CalSch/HeliumJS/blob/master/examples/first-game.html))  
+In this tutorial you will learn:  
+* How to make a basic game with HeliumJS
+* How to make sprites
+* How to add scripts to sprites
+* How to get input
+
+## Table of contents
+1. [HTML](#html)
+2. [Making the game](#making-the-game)
+3. [Adding input with Scripts](#adding-input-with-scripts) 
+## HTML
 Let's start with the HTML, here's the base code:
 ```html
 <!DOCTYPE html>
@@ -26,7 +37,7 @@ Now lets add the canvas inside the body for the game to draw on:
 ...
 ```
 In my example the canvas' id is `gameScreen`, but you can change it  to something else if you want, just remember it for later!  
-  
+## Making the game
 Now lets make the script:
 ```html
 <script>
@@ -44,7 +55,7 @@ let camera=helium.Camera(0,0);
 game.setCamera(camera);
 ```
 This makes a Camera at position (0,0) and sets the game's active camera to it.  
-  
+## Making a player
 Now add the player:
 ```js
 let player=helium.Rectangle(40,30,20,20,"#ff0000");
@@ -71,5 +82,59 @@ game.setCamera(camera);
 
 game.start();
 ```
+## Adding input with Scripts
+Congratulations! You just made your first game with HeliumJS!  
+If you open the html file in the browser, it should look something like this:  
+![](https://raw.githubusercontent.com/CalSch/HeliumJS/master/images/FirstGame-1.png)  
+But it doesnt do anything, so let's make the player move!  
+  
+First, let's make a new script called `movementScript` and add it to the player:
+```js
+...
+let player=helium.Rectangle(40,30,20,20,"#ff0000");
+let movementScript=helium.Script(function(self){
+  //Movement code here (we'll add this later)
+});
 
-This tutorial is incomplete, I'll get done with it soon :)
+player.addScript(movementScript);
+...
+```
+The game will run the script every update loop.  
+  
+To get input, use `if (game.pressedKeys.[key])` and replace `[key]` with the key you want to get.  
+To make the player move right, add this to the movement script:
+```js
+if (game.pressedKeys.d) self.x++;
+```
+Here's how it works: if the key `d` is pressed, the player's x position will increase by 1.  
+*Note:* The `self` argument in the script function is the sprite that uses the script, in this case its the player.  
+  
+Now let's add the other three directions (the `w` key moves up, `s` moves down, and `a` moves left):
+```js
+if (game.pressedKeys.a) self.x--;
+if (game.pressedKeys.w) self.y--;
+if (game.pressedKeys.s) self.y++;
+```
+The game script should look like this:
+```js
+let canvas=helium.Canvas(300,200,"gameScreen");
+let game=helium.Game(canvas,60);
+let camera=helium.Camera(0,0);
+
+let player=helium.Rectangle(40,30,20,20,"#ff0000");
+let movementScript=helium.Script(function(self){
+  if (game.pressedKeys.d) self.x++;
+  if (game.pressedKeys.a) self.x--;
+  if (game.pressedKeys.w) self.y--;
+  if (game.pressedKeys.s) self.y++;
+});
+
+player.addScript(movementScript);
+
+game.addSprite(player);
+game.setCamera(camera);
+
+game.start();
+```
+  
+Now it's done! Open the html file in your browser and the player should respond to input.
