@@ -22,8 +22,8 @@ Let's start with the HTML, here's the base code:
 <head>
     <meta charset="UTF-8">
     <title>My First Game</title>
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="../lib/lib.js"></script>
+    <link href="style.css" rel="stylesheet" type="text/css" />  <!-- Change this to your path to your style (Optional) -->
+    <script src="../lib/lib.js"></script> <!-- Change this to your path to lib.js -->
 </head>
 <body>
 
