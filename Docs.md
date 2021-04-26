@@ -13,7 +13,7 @@ Properties:
 * `screenWidth`: (Number)The canvas' width
 * `screenHeight`: (Number) The canvas' height
 * `frame`: (Number) The current frame, increments every game loop
-* `bgColor`: (String) The background color of the game screen
+* `bgColor`: (String) The background color of the game screen (Default: #ffffff)
 * `running`: (Bool) If the game is running
 * `deltaTime`: (Number) The number of milliseconds since the last frame
 * `sprites`: (List) The sprites in the game, (Use `addSprite` to add a sprite instead of manually adding one)
