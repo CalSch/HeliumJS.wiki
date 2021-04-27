@@ -94,6 +94,23 @@ Properties:
 
 ***
 
+### `Text(x,y,text,style)`
+Initializes a `Text` object.  
+Parameters:
+* `x`: (Number) Top-left X position
+* `y`: (Number) Top-left Y position
+* `text`: (String) The text to display
+* `style`: (String) The style of the text (eg. `12px red`)
+
+Properties:
+* `x`: (Number) Top-left X position
+* `y`: (Number) Top-left Y position
+* `text`: (String) The text to display
+* `style`: (String) The style of the text (eg. `12px red`)
+* `scripts`: (List) The list of scripts it has (Each script gets run on update)
+
+***
+
 ### `Sprite(update,draw)` **(Incomplete)**
 A base plate for making custom sprites.  
 Parameters:
@@ -104,3 +121,16 @@ Properties:
 * `update`: (Function) Update function (Gets called every frame update)
 * `draw`: (Function) Draw function (Gets called _after_ every frame update)
 * `scripts`: (List) The list of scripts it has
+
+***
+
+### `Camera(x,y)`
+A camera for the game  
+Parameters:
+* `x`: (Number) Top-left X position
+* `y`: (Number) Top-left Y position
+
+Properties:
+* `x`: (Number) Top-left X position
+* `y`: (Number) Top-left Y position
+* `scripts`: (List) The list of scripts it has (Unused)
